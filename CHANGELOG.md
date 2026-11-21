@@ -2,6 +2,16 @@
 
 All notable changes to `@metaengine/openapi-fetch` will be documented in this file.
 
+## [1.2.0] - 2026-11-21
+
+### Features
+
+- Generate clients for OpenAPI 3.2 `query` operations, including their request bodies.
+
+### Bug Fixes
+
+- Fix `--date-transformation` for scalar date arrays and nested arrays containing date fields. Null entries are preserved.
+
 ## [1.1.2] - 2026-09-27
 
 ### Bug Fixes
