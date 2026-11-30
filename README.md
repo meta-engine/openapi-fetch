@@ -1,5 +1,19 @@
 # MetaEngine OpenAPI Fetch
 
+<!-- metaengine:distribution -->
+[Package guide](https://www.metaengine.eu/packages/openapi-fetch) · [npm](https://www.npmjs.com/package/@metaengine/openapi-fetch) · [NuGet engine](https://www.nuget.org/packages/MetaEngine.TypeScript.OpenApi.Fetch)
+
+## Pinned MetaEngine CLI
+
+For `openapi/typescript-fetch` on linux-arm64, linux-x64, osx-arm64, osx-x64, win-x64, install the MetaEngine CLI into your project. Commit the npm lockfile with the generator configuration.
+
+```sh
+npm install --save-dev --save-exact @metaengine/cli@0.1.1
+```
+
+Use the repository-local `./node_modules/.bin/metaengine` command.
+<!-- /metaengine:distribution -->
+
 [![npm version](https://img.shields.io/npm/v/@metaengine/openapi-fetch.svg)](https://www.npmjs.com/package/@metaengine/openapi-fetch)
 [![npm downloads](https://img.shields.io/npm/dm/@metaengine/openapi-fetch.svg)](https://www.npmjs.com/package/@metaengine/openapi-fetch)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
