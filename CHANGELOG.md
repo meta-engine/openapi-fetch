@@ -2,6 +2,10 @@
 
 All notable changes to `@metaengine/openapi-fetch` will be documented in this file.
 
+## [1.2.2] - 2026-12-01
+
+Maintenance release. Updated package publishing metadata. No changes to the CLI or generated output.
+
 ## [1.2.0] - 2026-11-21
 
 ### Features
