@@ -2,6 +2,14 @@
 
 All notable changes to `@metaengine/openapi-fetch` will be documented in this file.
 
+## [2.0.0]
+
+Nullable dictionaries preserve null. The request timeout accepts fractional seconds. Generated HTTP errors retain the response status and body.
+
+**Migration** Read nullable dictionaries with `model.labels?.[key]`. Set a single timeout for each request. For example, `--timeout 0.05` sets a 50 ms budget.
+
+[Generator 2.0.0](https://www.nuget.org/packages/MetaEngine.TypeScript.OpenApi.Fetch/2.0.0)
+
 ## [1.2.2] - 2026-12-01
 
 Maintenance release. Updated package publishing metadata. No changes to the CLI or generated output.

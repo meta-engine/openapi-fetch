@@ -45,6 +45,12 @@ Runs on Node, browsers, Vite, SvelteKit, Next.js, Bun, Deno, and any TS runtime 
 
 ---
 
+## Upgrading to 2.0.0
+
+Read nullable dictionaries with `model.labels?.[key]`. Set a single timeout for each request. For example, `--timeout 0.05` sets a 50 ms budget.
+
+[Release notes](CHANGELOG.md)
+
 ## Installation
 
 ```bash
